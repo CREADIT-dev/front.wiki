@@ -43,3 +43,5 @@
   "responseCode" : 1, /* 0: success, 1: Existing id, 2: Existing Nickname*/
 }
 ```
+
+***
