@@ -1,26 +1,20 @@
-# API 명세서(20200222)
+# API 명세서(20200223)
 ## User
 ### 로그인(수정중)  
 
->[POST] /api/auth/login  
+>[POST] /user/login  
 
 **Parameter**
 |        key        |       value        |  
 |:---: | :---: |
-|     email         |       asdf@naver.com      |
-|     password       |    abcd         | 
+|     id         |       sdafer      |
+|     pw         |    sdfikn123         | 
 
 
 **Return**  
 ``` 
 {
-  "user": {
-    "uid": "-L6-eWcIq6lo3YYBTpxs",
-    "email": "abcvjna@naver.com",
-    "password": "alkdsnf123",
-    "nickname": "Creadit"
-  },
-  "responseCode": 0, /* 0 : success, 1 : login failed(Invalid ID), 2: login failed(Invalid PW) */
+  "loginRes": 200 /* status code로 주시면 됩니다. */
   "sessionId": "abaskdjlfn123aewnrfasdfkln"
 }
 ```
@@ -32,15 +26,15 @@
 **Parameter**
 |        key        |       value        |  
 |:---: | :---: |
-|     email         |       asdf@naver.com      |
+|     id         |       asdf123      |
 |     pasword       |    sdafsdf1234        | 
-|     nickname |    cvbadfg         | 
+|     nick |    cvbadfg         | 
 
 
 **Return**  
 ``` 
 {
-  "responseCode" : 1, /* 0: success, 1: Existing id, 2: Existing Nickname*/
+  "joinRes" : 200 /* status code로 주시면 됩니다. */
 }
 ```
 
