@@ -2,7 +2,7 @@
 ## User
 ### 로그인(수정중)  
 
->[POST] /user/login  
+>[POST] user/login  
 
 **Parameter**
 |        key        |       value        |  
@@ -21,7 +21,7 @@
 
 ### 회원가입(수정중)
 
->[POST] /api/auth/register
+>[POST] user/join
 
 **Parameter**
 |        key        |       value        |  
