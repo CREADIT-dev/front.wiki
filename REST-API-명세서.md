@@ -1,21 +1,21 @@
 # API 명세서(20200223)
 ## Auth
-### 로그인(수정중)  
 ### Prefix : auth/
+### 로그인(수정중)  
 >[POST] /login
 
 **Parameter**
 |        key        |       value        |  
 |:---: | :---: |
-|     id         |       sdafer      |
-|     pw         |    sdfikn123         | 
+|     "username"         |       "a@b.com"      |
+|     "password"         |    "sdfikn123"         | 
 
 
 **Return**  
 ``` 
 {
   "loginRes": 200 /* status code로 주시면 됩니다. */
-  "sessionId": "abaskdjlfn123aewnrfasdfkln"
+  "token": (auth token)
 }
 ```
 
