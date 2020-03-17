@@ -26,9 +26,9 @@
 **Parameter**
 |        key        |       value        |  
 |:---: | :---: |
-|     email         |       "a@b.com"  |
-|     display_name       |    "display"        | 
-|     password |    "password"         | 
+|     "email"         |       "a@b.com"  |
+|     "display_name"       |    "display"        | 
+|     "password" |    "password"         | 
 
 
 **Return**  
