@@ -1,8 +1,8 @@
 # API 명세서(20200223)
-## User
+## Auth
 ### 로그인(수정중)  
-
->[POST] user/login  
+### Prefix : auth/
+>[POST] /login
 
 **Parameter**
 |        key        |       value        |  
@@ -21,14 +21,14 @@
 
 ### 회원가입(수정중)
 
->[POST] user/join
+>[POST] /sign-up
 
 **Parameter**
 |        key        |       value        |  
 |:---: | :---: |
-|     id         |       asdf123      |
-|     pasword       |    sdafsdf1234        | 
-|     nick |    cvbadfg         | 
+|     email         |       "a@b.com"  |
+|     display_name       |    "display"        | 
+|     password |    "password"         | 
 
 
 **Return**  
